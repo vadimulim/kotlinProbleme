@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MathTasks</string>
+    <string name="app_subtitle">6 математических задач</string>
+
+    <string name="btn_back">← Назад</string>
+    <string name="btn_calculate">Рассчитать</string>
+    <string name="btn_get_result">Получить результат</string>
+    <string name="btn_find_root">Найти корень</string>
+    <string name="btn_determine">Определить</string>
+    <string name="btn_check">Проверить</string>
+
+    <!-- Task Titles & Menu -->
+    <string name="task1_title">1. Квадратное уравнение</string>
+    <string name="task1_subtitle">Найти число корней уравнения ax² + bx + c = 0</string>
+
+    <string name="task2_title">2. Оценка по пятибалльной системе</string>
+    <string name="task2_subtitle">Получить строковую нотацию оценки от 1 до 5</string>
+
+    <string name="task3_title">3. Биквадратное уравнение</string>
+    <string name="task3_subtitle">Найти наименьший корень уравнения ax⁴ + bx² + c = 0</string>
+
+    <string name="task4_title">4. Мой возраст</string>
+    <string name="task4_subtitle">Получить правильную форму возраста для 0 &lt; n &lt; 200</string>
+
+    <string name="task5_title">5. Путник</string>
+    <string name="task5_subtitle">Определить время до прохождения половины пути</string>
+
+    <string name="task6_title">6. Шахматные ладьи</string>
+    <string name="task6_subtitle">Определить угрозы королю от двух ладей</string>
+
+    <!-- Task Hints & Labels -->
+    <string name="hint_a">Коэффициент a</string>
+    <string name="hint_b">Коэффициент b</string>
+    <string name="hint_c">Коэффициент c</string>
+
+    <string name="hint_grade">Оценка (1 - 5)</string>
+    <string name="hint_age">Введите возраст</string>
+
+    <string name="hint_t1">Время t1 (ч)</string>
+    <string name="hint_v1">Скорость v1 (км/ч)</string>
+    <string name="hint_t2">Время t2 (ч)</string>
+    <string name="hint_v2">Скорость v2 (км/ч)</string>
+    <string name="hint_t3">Время t3 (ч)</string>
+    <string name="hint_v3">Скорость v3 (км/ч)</string>
+
+    <string name="label_king">Позиция короля</string>
+    <string name="label_rook1">Первая ладья</string>
+    <string name="label_rook2">Вторая ладья</string>
+    <string name="hint_x">Координата X (1-8)</string>
+    <string name="hint_y">Координата Y (1-8)</string>
+
+    <!-- Results -->
+    <string name="label_result">Результат:</string>
+    <string name="label_smallest_root">Наименьший корень:</string>
+    <string name="label_time_half">Время до половины пути:</string>
+
+    <!-- Errors -->
+    <string name="error_empty_field">Заполните это поле</string>
+    <string name="error_invalid_number">Введите корректное число</string>
+    <string name="error_grade_range">Введите число от 1 до 5</string>
+    <string name="error_age_range">Возраст должен быть от 1 до 199</string>
+    <string name="error_travel_time">Время должно быть &gt;= 0</string>
+    <string name="error_travel_speed">Скорость должна быть &gt; 0</string>
+    <string name="error_coord_range">Координата должна быть от 1 до 8</string>
+</resources>

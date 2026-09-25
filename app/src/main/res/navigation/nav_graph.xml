@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/menuFragment">
+
+    <fragment
+        android:id="@+id/menuFragment"
+        android:name="com.example.mathtasks.ui.menu.MenuFragment"
+        android:label="fragment_menu"
+        tools:layout="@layout/fragment_menu">
+
+        <action
+            android:id="@+id/action_menuFragment_to_task1Fragment"
+            app:destination="@id/task1Fragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_task2Fragment"
+            app:destination="@id/task2Fragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_task3Fragment"
+            app:destination="@id/task3Fragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_task4Fragment"
+            app:destination="@id/task4Fragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_task5Fragment"
+            app:destination="@id/task5Fragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_task6Fragment"
+            app:destination="@id/task6Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/task1Fragment"
+        android:name="com.example.mathtasks.ui.task1.Task1Fragment"
+        android:label="fragment_task1"
+        tools:layout="@layout/fragment_task1" />
+
+    <fragment
+        android:id="@+id/task2Fragment"
+        android:name="com.example.mathtasks.ui.task2.Task2Fragment"
+        android:label="fragment_task2"
+        tools:layout="@layout/fragment_task2" />
+
+    <fragment
+        android:id="@+id/task3Fragment"
+        android:name="com.example.mathtasks.ui.task3.Task3Fragment"
+        android:label="fragment_task3"
+        tools:layout="@layout/fragment_task3" />
+
+    <fragment
+        android:id="@+id/task4Fragment"
+        android:name="com.example.mathtasks.ui.task4.Task4Fragment"
+        android:label="fragment_task4"
+        tools:layout="@layout/fragment_task4" />
+
+    <fragment
+        android:id="@+id/task5Fragment"
+        android:name="com.example.mathtasks.ui.task5.Task5Fragment"
+        android:label="fragment_task5"
+        tools:layout="@layout/fragment_task5" />
+
+    <fragment
+        android:id="@+id/task6Fragment"
+        android:name="com.example.mathtasks.ui.task6.Task6Fragment"
+        android:label="fragment_task6"
+        tools:layout="@layout/fragment_task6" />
+
+</navigation>
